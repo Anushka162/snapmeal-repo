@@ -1,0 +1,6 @@
+{
+  "diabetes": {"carbs_gt": 65, "sugar_gt": 15, "reason": "Heavy carbs or sugar can cause a quick blood sugar spike."},
+  "bp": {"sodium_gt": 400, "reason": "High sodium can raise blood pressure."},
+  "cholesterol": {"fat_gt": 25, "fried": true, "reason": "Fried food or high fat can raise cholesterol."},
+  "weight_loss": {"kcal_gt": 500, "reason": "This meal is high in calories."}
+}

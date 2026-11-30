@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>SnapMeal – Your AI dietitian</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+<nav><div class="logo"><i></i>SnapMeal</div><div><a href="#how">How it works</a><a href="#why">Why not a chatbot</a><a href="#score">Health Credit</a></div></nav>
+
+<header class="hero">
+<div>
+<h1>Snap your plate. Know if it suits your body.</h1>
+<p class="lead">SnapMeal reads your meal, matches it to Indian food composition data, and checks it against your health condition or your doctor’s diet plan.</p>
+<div class="facts"><div><b>IFCT-based</b>Nutrition values from fixed tables</div><div><b>Rule-checked</b>Tags come from rules, not opinions</div><div><b>Doctor-linked</b>Follow-up and weekly reports</div></div>
+</div>
+
+<div class="card" id="demo">
+<h3>Try a meal scan</h3>
+<div class="up"><input type="file" id="file" accept="image/*" aria-label="Upload a meal photo"><img id="prev" alt="Your meal photo"></div>
+<small style="color:var(--mute);font-size:13px">This demo can’t recognise photos yet. After uploading, pick the dishes below, or start from a sample meal.</small>
+<div class="lbl">Sample meals</div>
+<div class="chips presets"><button data-p="0">Chips and cola</button><button data-p="1">Rice, dal, gulab jamun</button><button data-p="2">Roti, fish, amaranth</button></div>
+<div class="lbl">Your health conditions</div>
+<div class="chips" id="conds"></div>
+<div class="lbl">Dishes on the plate</div>
+<div class="chips" id="dishes"></div>
+<div style="margin-top:16px"><button class="btn" id="go">Check this meal</button></div>
+<div id="res" class="res" aria-live="polite" hidden></div>
+</div>
+</header>
+
+<section id="how">
+<h2>From photo to advice in five steps</h2>
+<p class="sub">Each step has one job, and the health tag is decided by rules a doctor can read and change.</p>
+<div class="steps">
+<div><b>Click photo</b>Upload a snap of your plate.</div>
+<div><b>AI scan</b>Finds the dishes and portion sizes.</div>
+<div><b>Nutrient match</b>Calories, protein, carbs and fat as a range.</div>
+<div><b>Condition check</b>Filters by your condition or prescription.</div>
+<div><b>Health score</b>Earn credit for healthy choices and recovery.</div>
+</div>
+</section>
+
+<section>
+<h2>The problems we solve</h2>
+<p class="sub">Most people give up on diet tracking because it is slow, generic, and disconnected from their clinic.</p>
+<div class="grid3">
+<div class="card"><h3>Calorie blind spot</h3>People don’t know what is on their plate, and manual tracking is too slow to keep up.</div>
+<div class="card"><h3>One diet doesn’t fit all</h3>Diabetes, high BP and high cholesterol each need different food, but generic advice treats them the same.</div>
+<div class="card"><h3>Consistency fades</h3>Looking up ingredients for every meal wears people down, so they drop their health goals.</div>
+</div>
+</section>
+
+<section id="why">
+<h2>Why not just ask a chatbot?</h2>
+<p class="sub">A general chatbot answers a question. SnapMeal follows your health over time.</p>
+<div class="tbl"><table>
+<tr><th>Need</th><th>General AI chatbot</th><th>SnapMeal</th></tr>
+<tr><td>Nutrition accuracy</td><td>Estimates calories from broad training data.</td><td>AI names the food; values come from fixed IFCT tables.</td></tr>
+<tr><td>Personal guidance</td><td>Similar tips for everyone.</td><td>Calorie, sodium and ingredient limits per condition.</td></tr>
+<tr><td>Doctor review</td><td>No review of the advice.</td><td>Rules reviewed by a doctor or nutritionist.</td></tr>
+<tr><td>Follow-up</td><td>Each chat starts fresh.</td><td>Progress tracking, long-term record, doctor access.</td></tr>
+</table></div>
+</section>
+
+<section id="score">
+<h2>Health Credit: rewards for getting better</h2>
+<p class="sub">Points come from healthy meals and real check-up results, not from eating less. Try it: scan meals above and watch your score move.</p>
+<div class="score card">
+<div><div class="big" id="sc">0</div><div style="color:var(--mute)">Health Credit points</div>
+<div class="bar"><i id="bar"></i></div><div id="streak" style="color:var(--mute)">Meals checked: 0</div></div>
+<div>
+<label class="ck"><input type="checkbox" id="mult"> Following my doctor’s prescribed diet (1.5× points)</label>
+<label class="ck"><input type="checkbox" id="bio"> Clinic check-up showed lower HbA1c, BP or uric acid (+50 bonus)</label>
+<div class="note">Points per meal: Good +20, Average +5, Better avoided +0. Leaderboard ranks improvement, not calories cut.</div>
+</div></div>
+</section>
+
+<footer>SnapMeal hackathon demo. Nutrition numbers here are approximate samples, not the full IFCT data, and this is not medical advice. Always follow your doctor’s guidance.</footer>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

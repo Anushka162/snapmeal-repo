@@ -1,0 +1,11 @@
+[
+{"id":"chips","name":"Lay's chips (1 packet)","kcal":260,"protein":3.5,"carbs":26.7,"fat":16.5,"sugar":1,"sodium":480,"fried":true,"swap":"roasted chana, makhana or ragi baked chips"},
+{"id":"cola","name":"Diet cola (1 can)","kcal":0,"protein":0,"carbs":0,"fat":0,"sugar":0,"sodium":40,"fried":false,"swap":"sparkling water or fruit-infused water"},
+{"id":"rice","name":"White rice (1 bowl)","kcal":200,"protein":4,"carbs":45,"fat":0.5,"sugar":0,"sodium":2,"fried":false,"swap":"half a bowl, or a roti instead"},
+{"id":"dal","name":"Dal (1 bowl)","kcal":150,"protein":9,"carbs":20,"fat":4,"sugar":2,"sodium":300,"fried":false,"swap":null},
+{"id":"gj","name":"Gulab jamun (1 pc)","kcal":150,"protein":2,"carbs":22,"fat":6,"sugar":18,"sodium":20,"fried":true,"swap":"fresh cucumber salad"},
+{"id":"roti","name":"Wheat roti (1 pc)","kcal":100,"protein":3,"carbs":18,"fat":2,"sugar":0,"sodium":60,"fried":false,"swap":null},
+{"id":"fish","name":"Fish steak, grilled (1 pc)","kcal":190,"protein":22,"carbs":0,"fat":11,"sugar":0,"sodium":120,"fried":false,"swap":null},
+{"id":"amar","name":"Red amaranth stir-fry (100 g)","kcal":70,"protein":3,"carbs":6,"fat":4,"sugar":1,"sodium":80,"fried":false,"swap":null},
+{"id":"sam","name":"Samosa (1 pc)","kcal":260,"protein":4,"carbs":28,"fat":15,"sugar":1,"sodium":400,"fried":true,"swap":"baked oats cutlet with nuts"}
+]
